@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**7** solved · 0 problems · 0 labs · 1 math · 6 intuition
+**8** solved · 0 problems · 0 labs · 2 math · 6 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -13,6 +13,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | | Difficulty | Solved | |
 | --- | --- | --- | --- |
 | [Matrix Basics](https://www.deep-ml.com/math-problems/9) | easy | 2026-12-26 | [solution](math/0009-matrix-basics) |
+| [Matrix Multiplication](https://www.deep-ml.com/math-problems/10) | medium | 2026-12-26 | [solution](math/0010-matrix-multiplication) |
 
 ## Intuition
 
