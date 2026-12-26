@@ -12,6 +12,6 @@ def calculate_dot_product(vec1, vec2):
     # Your code here
     vect1=np.asarray(vec1)
     vect2=np.asarray(vec2)
-    return float(np.dot(vec1,vect2))
+    return np.dot(vec1,vect2)
 
     pass
